@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>전신 관절 인형</title><link rel="icon" href="data:,">
+<style>html,body{margin:0;height:100%;background:#16130f}canvas{display:block;margin:auto;height:100vh;max-width:100vw;object-fit:contain}select{position:fixed;left:12px;top:12px;font:15px system-ui;padding:6px 10px}
+#moods{position:fixed;left:12px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:8px;padding:12px 10px;border-radius:12px;background:#16130fd9;color:#efe6d8;font:14px system-ui}#moods[hidden]{display:none}
+#moods button{font:inherit;color:inherit;background:none;border:1px solid #6b5c45;border-radius:8px;padding:8px 12px;cursor:pointer}#moods button:hover{background:#3a3125}#moods button[aria-pressed=true]{background:#c89b4a;border-color:#c89b4a;color:#16130f}#moods #say{margin-top:8px}#moods :focus-visible{outline:2px solid #e8c37a;outline-offset:2px}
+#strength{position:fixed;right:18px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:12px;padding:16px 10px;border-radius:12px;background:#16130fd9;color:#efe6d8;font:14px system-ui}
+#strength input{writing-mode:vertical-lr;direction:rtl;height:min(300px,45vh);width:24px;margin:0;accent-color:#c89b4a;cursor:pointer}
+#strength output{width:5ch;text-align:center;font-variant-numeric:tabular-nums}
+#strength button{font:inherit;color:inherit;background:none;border:1px solid #6b5c45;border-radius:8px;padding:6px 10px;cursor:pointer}#strength button:hover{background:#3a3125}
+#strength :focus-visible{outline:2px solid #e8c37a;outline-offset:2px}
+/* 옆에 자리가 없으면 아래로 내리고, 그림은 그만큼 비켜선다 */
+@media (max-width:700px),(max-aspect-ratio:11/10){canvas{height:calc(100vh - 140px)}#moods{left:50%;top:auto;bottom:76px;transform:translateX(-50%);flex-direction:row;gap:6px;padding:8px;white-space:nowrap}#moods button{padding:7px 9px}#moods #say{margin:0}#strength{right:50%;top:auto;bottom:12px;transform:translateX(50%);flex-direction:row;white-space:nowrap}#strength input{writing-mode:horizontal-tb;direction:ltr;height:24px;width:38vw}}</style></head>
+<body><canvas id="cv"></canvas><select id="who" aria-label="인물"></select><div id="moods" role="group" aria-label="표정" hidden></div><div id="strength"><label for="power">움직임</label><input id="power" type="range" min="0" max="200" step="5" value="100"><output id="powerNum" for="power">100%</output><button id="powerReset" type="button">100%로</button></div><script type="module" src="/src/main.ts"></script></body></html>

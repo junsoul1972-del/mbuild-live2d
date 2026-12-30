@@ -1,0 +1,16 @@
+node_modules/
+dist/
+__pycache__/
+venv/
+.claude/
+player/check/
+/art/
+_draw/
+log_*.txt
+p_*.txt
+check_*.jpg
+fx_src.png
+fx_head.*
+fx_lid.*
+fx_hair.*
+src_nopad.png

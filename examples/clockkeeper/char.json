@@ -1,0 +1,215 @@
+{
+ "key": "clockkeeper",
+ "level": "full",
+ "who": "woman",
+ "screen": "green",
+ "hair": "long wavy silver-lilac hair with a loose bun, bangs and long side waves",
+ "head": [
+  224,
+  50,
+  600
+ ],
+ "bg": "bg.png",
+ "hairBehind": true,
+ "front": "R",
+ "arms": {
+  "L": {
+   "look": "slender brass and black-steel mechanical arm, hanging open away from the body",
+   "upper": "black steel and brass mechanical upper arm from the jacket shoulder down to the round brass elbow joint",
+   "fore": "mechanical forearm with the glass clockwork window and thin copper pipe, from the round brass elbow joint down to the brass wrist ring",
+   "hand": "articulated brass hand and fingers"
+  },
+  "R": {
+   "look": "black jacket sleeve with a big puffed shoulder, white cuff frill, black lace glove holding a giant brass key",
+   "upper": "big puffed black upper sleeve from the shoulder seam and the narrow black sleeve down to the bend of the elbow",
+   "fore": "narrow black sleeve from the elbow bend to the gold trimmed cuff and the white frill",
+   "hand": "black lace gloved fist and the whole giant brass key"
+  }
+ },
+ "cloth": {
+  "clothA": "all wine-red satin overskirt drapes and train on the LEFT side of the picture, left of the legs, from the waist to the floor",
+  "clothB": "all wine-red satin overskirt drapes and train on the RIGHT side of the picture, including the dark wine-red train visible behind and between the legs"
+ },
+ "joints": {
+  "shoulderL": [
+   454,
+   340
+  ],
+  "elbowL": [
+   373,
+   508
+  ],
+  "wristL": [
+   237,
+   647
+  ],
+  "shoulderR": [
+   694,
+   330
+  ],
+  "elbowR": [
+   746,
+   518
+  ],
+  "wristR": [
+   908,
+   569
+  ],
+  "handGain": {
+   "R": 0.45
+  }
+ },
+ "trim": {
+  "ribbon": {
+   "area": [
+    [
+     396,
+     143
+    ],
+    [
+     446,
+     127
+    ],
+    [
+     494,
+     125
+    ],
+    [
+     520,
+     139
+    ],
+    [
+     528,
+     134
+    ],
+    [
+     527,
+     160
+    ],
+    [
+     518,
+     170
+    ],
+    [
+     514,
+     230
+    ],
+    [
+     484,
+     288
+    ],
+    [
+     396,
+     288
+    ]
+   ],
+   "root": [
+    504,
+    142
+   ],
+   "tip": [
+    428,
+    264
+   ],
+   "amp": 12,
+   "speed": 1.7
+  }
+ },
+ "flat": [
+  211,
+  211,
+  211
+ ],
+ "order": [
+  "back",
+  "rear",
+  "clothB",
+  "clothA",
+  "upperL",
+  "body",
+  "upperR",
+  "foreL",
+  "foreR",
+  "handL",
+  "handR",
+  "side",
+  "head",
+  "lid",
+  "hair"
+ ],
+ "flows": {
+  "clothA": {
+   "amp": 19
+  },
+  "clothB": {
+   "amp": 18
+  }
+ },
+ "shade": 0.74,
+ "frontHair": [
+  [
+   [
+    628,
+    266
+   ],
+   [
+    650,
+    262
+   ],
+   [
+    668,
+    284
+   ],
+   [
+    666,
+    298
+   ],
+   [
+    650,
+    306
+   ],
+   [
+    630,
+    302
+   ],
+   [
+    613,
+    297
+   ],
+   [
+    613,
+    284
+   ],
+   [
+    620,
+    274
+   ]
+  ],
+  [
+   [
+    505,
+    155
+   ],
+   [
+    560,
+    155
+   ],
+   [
+    560,
+    200
+   ],
+   [
+    548,
+    212
+   ],
+   [
+    528,
+    212
+   ],
+   [
+    505,
+    200
+   ]
+  ]
+ ]
+}
