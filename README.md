@@ -19,7 +19,7 @@
 | | |
 |---|---|
 | Claude Code 또는 Codex | 스킬을 실행합니다 |
-| [Codex CLI](https://github.com/openai/codex) | 재료 그림을 그립니다. 로그인이 필요하고 **본인의 Codex 사용량이 듭니다**(한 명에 9장 안팎) |
+| [Codex CLI](https://github.com/openai/codex) | 재료 그림을 그립니다. 로그인이 필요하고 **본인의 Codex 사용량이 듭니다**(한 명에 11장 안팎) |
 | Python 3.10 이상 | 자르기. 처음에 윤곽 모델 약 1GB를 내려받습니다 |
 | Node.js 20 이상, Chrome | 재생과 검수 |
 
@@ -102,7 +102,7 @@ python scripts/face.py examples/clockkeeper player/public/rig/clockkeeper
 |---|---|
 | `SKILL.md` | 만드는 순서와 지킬 것 |
 | `references/troubleshooting.md` | 증상별 고치는 법 |
-| `scripts/` | 재료 그림(`prep.py`), 자르기(`cut.py`), 얼굴 파츠(`face.py`) |
+| `scripts/` | 재료 그림(`prep.py`), 자르기(`cut.py`), 뒷머리·뒷자락 메우기(`back.py`), 얼굴 파츠(`face.py`) |
 | `player/` | 재생기와 검수 도구(`check.mjs`) |
 | `examples/clockkeeper/` | 견본의 원화, 설정, 재료 그림 |
 

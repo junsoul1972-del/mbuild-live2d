@@ -4,6 +4,7 @@ python cut.py <인물 폴더> <내보낼 폴더>     → 파츠 *.webp · rig.js
 import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from rigkit import *
 from prep import HEAD, FULL
+from back import fill
 if len(sys.argv) < 3: sys.exit(__doc__)
 D, OUT = sys.argv[1], os.path.abspath(sys.argv[2]); need(D, 'char.json'); need(D, 'src.png', 'head_src.png', 'mask_full.png', 'mask_head.png', 'closed.png', 'face.png', 'map_head.png', *(['body.png', 'map_full.png'] if json.load(open(os.path.join(D, 'char.json'), encoding='utf8')).get('level') == 'full' else [])); os.chdir(D); os.makedirs(OUT, exist_ok=True)
 C = json.load(open('char.json', encoding='utf8')); full = C.get('level') == 'full'; note = []; green = C.get('screen') == 'green'
@@ -195,6 +196,7 @@ for n in order:
         col_, al_ = lay(src, R[n], np.maximum(behind_pole(R[n] > .5) * 1., np.maximum(tuckin * np.maximum(still * (n not in fc), dil(limbs, 5) & mid), np.maximum(0, sum([R[m] for m in order[order.index(n) + 1:] if m in arms and 'cloth' in m], np.zeros((H, W)))))), 34, plain_)
         own = soft(F[n] & ~dil(limbs, 2) & ero(mk > .9, 1), .8)[..., None]; save(n, col_ * (1 - own) + src * own, al_)   # 팔·무기 바로 옆이라도 덮이지 않는 곳은 원화 픽셀 그대로
     elif full and n in arms: late = [m for m in order[order.index(n) + 1:] if m in arms and (m[-1] == n[-1] or 'cloth' in n)]; n in F and save(n, *lay(src, R[n], sum([R[m] for m in late], still * (order.index(n) < order.index('body'))), 34 if 'cloth' in n else 16))
+fill(OUT, rig, C, mk, note)   # 가려져 있던 뒷머리와 뒷자락
 json.dump(rig, open(OUT + '/rig.json', 'w'), indent=1); Image.open(C.get('bg', 'bg.png')).convert('RGB').resize((W, H)).save(OUT + '/bg.webp', quality=88)
 # ── 가만히 있을 때 원화와 같은가
 T = Image.open(OUT + '/bg.webp').convert('RGBA')

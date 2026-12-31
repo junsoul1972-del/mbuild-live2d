@@ -15,7 +15,9 @@
 | 색칠 지도가 원화와 어긋난다 | 콘솔의 「윤곽 겹침」이 0.9 아래 | 그 지도만 지우고 다시 그린다 |
 | 발이 움직인다 | `hip`이 너무 낮다 | `joints.hip`을 허리로 올린다 |
 | 긴 머리가 어두운 덩어리에 덮인다 | 뒤통수 받침이 긴 머리보다 앞에 있다 | `hairBehind: true` |
-| 목 옆에 어두운 얼룩이 비친다 | 짧은 머리에 받침이 깔렸다 | `back: false` |
+| 목 옆에 어두운 얼룩이 비친다 | `hairback.png` 없이 색만 번진 받침이 깔렸다 | `prep.py`를 다시 돌려 `hairback.png`를 그린다. 뒷머리가 없는 인물이면 `back: false` |
+| 흔들릴 때 머리 뒤나 치마·코트 뒤가 비거나 뭉개진다 | 뒷머리·뒷자락 그림이 없거나 구멍이 난 채 그려졌다 | `hairback.png`·`clothback.png`를 열어 본다. 이상하면 `char.json`의 `hairBack`·`clothBack`에 모양을 적고, 그 그림만 지운 뒤 `prep.py` → `cut.py` → `face.py` |
+| 다리 사이에 없던 천이 비친다 | 두 갈래 자락을 한 장으로 이어 그렸다 | `clothBack`에 `two separate tails, leave the space between them empty`처럼 적고 `clothback.png`만 다시 그린다 |
 | 사슬·창대가 배경에 남아 안 움직인다 | 윤곽 마스크가 놓쳤다 | `trust`에 그 부위 |
 | 팔이 벌어질 때 옷 한 줄이 손에 붙어 온다 | 색칠 지도의 경계가 몇 픽셀 밀렸다 | 원화에 눈금을 그려 그 줄을 `add.body`나 `add.clothA`로 |
 | 작은 점이 떠다닌다 | 파츠에 떨어진 조각이 남았다 | 파츠별 덩어리 수를 세고 그 자리를 `add`로 원래 부위에 |
